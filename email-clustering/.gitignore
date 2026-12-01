@@ -1,0 +1,36 @@
+# Lokale Daten, Ausgaben und Originalarchive
+/data/
+/outputs/
+*.csv
+*.tsv
+!/examples/raw-emails.csv
+!/examples/text-emails.csv
+*.eml
+*.mbox
+*.msg
+*.pst
+*.ost
+*.zip
+*.docx
+
+# Lokale Konfiguration und Zugangsdaten
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# Python und Jupyter
+/.venv/
+/.nltk_data/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Betriebssystemdateien
+.DS_Store
+Thumbs.db
