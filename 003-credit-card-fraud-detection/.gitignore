@@ -1,0 +1,17 @@
+/data/*
+!/data/README.md
+/.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+*.py[cod]
+*.log
+*.tmp
+.env
+.env.*
+*.joblib
+*.pkl
+*.pickle
+.DS_Store
+Thumbs.db
