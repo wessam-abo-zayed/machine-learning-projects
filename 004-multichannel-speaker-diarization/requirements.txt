@@ -1,0 +1,17 @@
+# Python 3.11 is the target environment from the notebook metadata.
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn>=1.4
+librosa
+soundfile
+torch==2.6.0
+torchaudio==2.6.0
+silero-vad
+speechbrain>=1.0.3
+resemblyzer==0.1.4
+openpyxl
+seaborn
+pydub
+jupyterlab

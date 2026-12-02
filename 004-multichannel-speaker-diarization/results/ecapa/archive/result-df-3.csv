@@ -1,0 +1,2 @@
+speaker_1,speaker_2,score,out,start_voice,end_voice,voice_len,combin_start_end_voice
+347,1072,tensor([0.2858]),True,945,1072,127,"[945, 1072]"
