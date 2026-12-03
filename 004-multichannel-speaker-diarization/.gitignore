@@ -1,0 +1,22 @@
+# Local recordings, transcriptions, checkpoints and run outputs
+/data/
+/models/
+/outputs/
+*.wav
+*.flac
+*.mat
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Local Python and notebook files
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.py[cod]
+.env
+.DS_Store
+Thumbs.db
