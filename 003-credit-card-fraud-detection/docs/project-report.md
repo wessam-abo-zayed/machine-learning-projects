@@ -1,6 +1,5 @@
 # Projektbericht zur Kreditkartenbetrugserkennung
 
-Der Bericht fasst die Projektarbeit vom 21. Juli 2025 auf Deutsch zusammen und gleicht ihre Implementierungs- und Ergebnisaussagen mit den Notebooks ab. Die [Ergebnistabellen](results.md) weisen abweichende Angaben aus dem Word-Bericht und aus den gespeicherten Notebook-Ausgaben einzeln aus.
 
 ## 1. Zielsetzung
 
